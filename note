@@ -1,0 +1,9 @@
+modal deploy chatterbox_tts.py
+npx prisma studio
+npx prisma db seed (for uploading all the voices)
+
+
+# in cmd 
+# modal run chatterbox_tts.py ^
+# --prompt "Hello from Chatterbox [chuckle]." ^
+# --voice-key "voices/system/cmsj0er2y000jcotvfc74uaok"
